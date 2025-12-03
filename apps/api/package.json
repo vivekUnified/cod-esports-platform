@@ -1,0 +1,33 @@
+{
+  "name": "api",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "ts-node-dev --respawn --transpile-only src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "@cod/translation": "*",
+    "@cod/types": "*",
+    "@fastify/cors": "latest",
+    "@fastify/jwt": "^10.0.0",
+    "@fastify/swagger": "latest",
+    "@fastify/swagger-ui": "latest",
+    "@prisma/client": "^5.0.0",
+    "@types/bcryptjs": "^2.4.6",
+    "bcryptjs": "^3.0.3",
+    "fastify": "latest",
+    "fastify-plugin": "^5.1.0",
+    "fastify-type-provider-zod": "latest",
+    "zod": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "eslint": "latest",
+    "prisma": "^5.0.0",
+    "ts-node-dev": "latest",
+    "typescript": "latest"
+  }
+}
